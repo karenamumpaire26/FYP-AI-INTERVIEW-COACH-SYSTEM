@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7e932c1c-ed50-4d11-b175-0f8d80df6402" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/src/cv_simple.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/cv_simple.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000006536542" />
+      <entry key="S10" value="1.0000360201625462" />
+      <entry key="S30" value="1.0662804219314328" />
+      <entry key="S60" value="1.7305380800481052" />
+      <entry key="M2" value="5.00421643502314" />
+      <entry key="M5" value="19.23640072985331" />
+      <entry key="M10" value="37.22775345319868" />
+      <entry key="M15" value="47.836889345996944" />
+      <entry key="M30" value="62.48511923610417" />
+      <entry key="H1" value="71.86361706744776" />
+      <entry key="H2" value="77.19042143912392" />
+      <entry key="H4" value="80.03190497815976" />
+      <entry key="D1" value="82.496261111493" />
+      <entry key="W1" value="82.92781198141081" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.04262812034983E-232" />
+      <entry key="S2" value="1.3207250771922629E-58" />
+      <entry key="S5" value="7.073040668120906E-24" />
+      <entry key="S10" value="2.8051813512638548E-12" />
+      <entry key="S30" value="2.0859740326646122E-4" />
+      <entry key="S60" value="0.023654034326882175" />
+      <entry key="M2" value="0.2834934295548437" />
+      <entry key="M5" value="1.443772535160858" />
+      <entry key="M10" value="2.626138329466826" />
+      <entry key="M15" value="3.2363707580001164" />
+      <entry key="M30" value="4.010577690838061" />
+      <entry key="H1" value="4.4745458935846205" />
+      <entry key="H2" value="4.729040709944497" />
+      <entry key="H4" value="4.86238931149913" />
+      <entry key="D1" value="4.976762481005204" />
+      <entry key="W1" value="4.996672863209791" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9201876506248751" />
+      <entry key="MS500" value="0.9835020740262483" />
+      <entry key="S2" value="0.9958497530944581" />
+      <entry key="S5" value="0.9983378303554539" />
+      <entry key="S10" value="0.9992045171140529" />
+      <entry key="S30" value="1.0660530245862345" />
+      <entry key="S60" value="1.7502744551871745" />
+      <entry key="M2" value="5.266408026036162" />
+      <entry key="M5" value="20.629649714687233" />
+      <entry key="M10" value="39.803609486017976" />
+      <entry key="M15" value="51.03052509938229" />
+      <entry key="M30" value="66.46825474097797" />
+      <entry key="H1" value="76.32256785782596" />
+      <entry key="H2" value="81.91114284173361" />
+      <entry key="H4" value="84.88999689194797" />
+      <entry key="D1" value="87.47228757554593" />
+      <entry key="W1" value="87.9243792060911" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MsOP25WT6YvSkGbETGjc2ZDJgs" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.cv_simple.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/StudentKarenAmumpair/IdeaProjects/FYP-PROTOTYPE/src",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\StudentKarenAmumpair\IdeaProjects\FYP-PROTOTYPE\src" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="cv_simple" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="FYP-PROTOTYPE" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\IdeaProjects\FYP-PROTOTYPE\.venv" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/cv_simple.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7e932c1c-ed50-4d11-b175-0f8d80df6402" name="Changes" comment="" />
+      <created>1796135787208</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796135787208</updated>
+      <workItem from="1796136626855" duration="2946000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/FYP_PROTOTYPE$cv_simple.coverage" NAME="cv_simple Coverage Results" MODIFIED="1796139555090" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+  </component>
+</project>

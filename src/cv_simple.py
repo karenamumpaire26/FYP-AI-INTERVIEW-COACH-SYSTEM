@@ -1,11 +1,7 @@
-"""Simple rule-based CV extraction (standard library only).
 
-python cv_simple.py              uses the built-in sample CV
-python cv_simple.py my_cv.txt    uses another CV saved as a .txt file
-"""
 import json, re, sys
 
-SAMPLE_CV = """Karen Amumpaire
+current_cv = """Karen Amumpaire
 +353 83 0239005
 karen.amumpaire@mymtu.ie
 https://www.linkedin.com/in/karenamumpaire/
@@ -49,18 +45,37 @@ Voluntary:
 * Developed leadership and relationship-building skills.
 """
 
-MONTH = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*"
-YEAR = r"(?:19|20)\d{2}"
-DATE = rf"(?:{MONTH}\s+)?{YEAR}(?:\s*[–-]\s*(?:{MONTH}(?:\s+{YEAR})?|{YEAR}|Present))?"
-
-
+headings={"skills": "skills", "technical skills": "skills",
+            "education": "education",
+            "work experience": "work_experience", "experience": "work_experience",
+            "voluntary": "work_experience", "voluntary experience": "work_experience",
+            "volunteering": "work_experience",
+            "projects": "projects"}
+notneeded_sections=["profile","summary"]
 def clean_line(line):
-
     return re.sub(r"^[\s*•\-–]+", "", line).strip()
 
 
-if __name__ == "__main__":
-    text = open(sys.argv[1], encoding="utf-8", errors="ignore").read() if len(sys.argv) > 1 else SAMPLE_CV
+def split_sec(text):
+    sections = {"personal_info": [], "skills": [], "education": [], "work_experience": [], "projects": []}
+    current_section = "personal_info"
     for line in text.splitlines():
-        if line.strip():
-            print(clean_line(line))
+        line = clean_line(line)
+        if line == "":
+            continue
+        heading = line.lower().rstrip(":")
+        if heading in notneeded_sections:
+            current_section = None
+        elif heading in headings:
+            current_section = headings[heading]
+        elif current_section is not None:
+            sections[current_section].append(line)
+    return sections
+
+
+if __name__ == "__main__":
+    sections = split_sec(current_cv)
+    for name in sections:
+        print(name)
+        print(sections[name])
+        print()
