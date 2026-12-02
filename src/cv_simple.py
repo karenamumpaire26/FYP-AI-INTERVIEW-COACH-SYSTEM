@@ -71,11 +71,21 @@ def split_sec(text):
         elif current_section is not None:
             sections[current_section].append(line)
     return sections
+def extract_personal_info(lines):
+    text = "".join(lines)
+    email=re.search(r"[\w.+-]+@[\w.+-]+", text)
+    phone=re.search(r"\+?\d[\d\s()-]{7,}\d", text)
+    info={"name":"", "email":"", "phone":""}
+    if len(lines) > 0:
+        info["email"] = lines[0]
+    if email:
+        info["email"] = email.group(0)
+    if phone:
+        info["phone"] = phone.group(0).strip()
+    return info
+
 
 
 if __name__ == "__main__":
     sections = split_sec(current_cv)
-    for name in sections:
-        print(name)
-        print(sections[name])
-        print()
+    print(extract_personal_info(sections["personal_info"]))
