@@ -84,8 +84,44 @@ def extract_personal_info(lines):
         info["phone"] = phone.group(0).strip()
     return info
 
+def has_year(line):
+    return re.search(r"\d{4}", line) is not None
 
+
+def split_line(line):
+
+    line = line.strip(" .")
+    if " | " in line:
+        left, dates = line.split(" | ", 1)
+    elif " – " in line:
+        left, dates = line.split(" – ", 1)
+    else:
+        left, _, dates = line.rpartition(",")
+    parts = left.split(",", 1)
+    title = parts[0].strip()
+    company = ""
+    if len(parts) > 1:
+        company = parts[1].strip()
+    return title, company, dates.strip()
+
+
+def extract_education(lines):
+    education = []
+    for line in lines:
+
+        if has_year(line) and len(line.split()) <= 15:
+            degree, institution, dates = split_line(line)
+            if "Present" in dates:
+                year = "Present"
+            else:
+                year = re.findall(r"\d{4}", dates)[-1]
+            education.append({"degree": degree, "institution": institution, "graduation_year": year})
+        elif len(education) > 0 and education[-1]["institution"] == "":
+            education[-1]["institution"] = line.strip(" .")
+    return education
 
 if __name__ == "__main__":
     sections = split_sec(current_cv)
     print(extract_personal_info(sections["personal_info"]))
+    for i in extract_education(sections["education"]):
+        print(i)
