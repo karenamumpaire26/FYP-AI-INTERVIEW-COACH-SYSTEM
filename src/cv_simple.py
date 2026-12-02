@@ -72,18 +72,17 @@ def split_sec(text):
             sections[current_section].append(line)
     return sections
 def extract_personal_info(lines):
-    text = "".join(lines)
-    email=re.search(r"[\w.+-]+@[\w.+-]+", text)
-    phone=re.search(r"\+?\d[\d\s()-]{7,}\d", text)
-    info={"name":"", "email":"", "phone":""}
+    text = " ".join(lines)
+    email = re.search(r"[\w.+-]+@[\w.+-]+", text)
+    phone = re.search(r"\+?\d[\d\s()-]{7,}\d", text)
+    info = {"name": "", "email": "", "phone": ""}
     if len(lines) > 0:
-        info["email"] = lines[0]
+        info["name"] = lines[0]
     if email:
         info["email"] = email.group(0)
     if phone:
         info["phone"] = phone.group(0).strip()
     return info
-
 def has_year(line):
     return re.search(r"\d{4}", line) is not None
 
@@ -119,9 +118,24 @@ def extract_education(lines):
         elif len(education) > 0 and education[-1]["institution"] == "":
             education[-1]["institution"] = line.strip(" .")
     return education
+def extract_work_experience(lines):
+    jobs = []
+    for line in lines:
+        if has_year(line) and len(line.split()) <= 15:
+            title, company, dates = split_line(line)
+            jobs.append({"title": title, "company": company, "duration": dates,"key_achievements":[]})
+        elif len(jobs) > 0 :
+            job=jobs[-1]
+            if job["company"] == "" and len(job["key_achievements"]) == 0:
+                job["company"] = line.strip(" .")
+            else:
+                job["key_achievements"].append(line)
 
+    return jobs
 if __name__ == "__main__":
     sections = split_sec(current_cv)
     print(extract_personal_info(sections["personal_info"]))
     for i in extract_education(sections["education"]):
+        print(i)
+    for i in extract_work_experience(sections["work_experience"]):
         print(i)
