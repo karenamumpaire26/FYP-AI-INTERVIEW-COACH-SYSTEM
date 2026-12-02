@@ -4,9 +4,15 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7e932c1c-ed50-4d11-b175-0f8d80df6402" name="Changes" comment="Add extract_education for degree, institution and graduation year">
+    <list default="true" id="7e932c1c-ed50-4d11-b175-0f8d80df6402" name="Changes" comment="Add extract work experience">
+      <change afterPath="$PROJECT_DIR$/src/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/templates/profile.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/templates/upload.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test_cv_extractor.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/cv_simple.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/cv_simple.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/cv_karen.txt" beforeDir="false" afterPath="$PROJECT_DIR$/src/cv_karen.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/cv_simple.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/cv_extractor.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,61 +36,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0003321217901382" />
-      <entry key="S2" value="1.1350067988847823" />
-      <entry key="S5" value="1.4651618040549554" />
-      <entry key="S10" value="1.9338632755519574" />
-      <entry key="S30" value="4.554723440253545" />
-      <entry key="S60" value="8.20644844054122" />
-      <entry key="M2" value="14.523159847091069" />
-      <entry key="M5" value="29.729995856673394" />
-      <entry key="M10" value="48.906981413801695" />
-      <entry key="M15" value="66.59785597131649" />
-      <entry key="M30" value="107.74589185700727" />
-      <entry key="H1" value="149.71488948986254" />
-      <entry key="H2" value="180.8391565095863" />
-      <entry key="H4" value="199.9650765718598" />
-      <entry key="D1" value="218.10577372430927" />
-      <entry key="W1" value="221.43797333354104" />
+      <entry key="MS100" value="1.1150266265905004" />
+      <entry key="MS500" value="1.831666287090952" />
+      <entry key="S2" value="3.7380002140622772" />
+      <entry key="S5" value="6.453136188158807" />
+      <entry key="S10" value="8.78521720420375" />
+      <entry key="S30" value="11.52711147612027" />
+      <entry key="S60" value="13.384190580756014" />
+      <entry key="M2" value="16.366172600483473" />
+      <entry key="M5" value="23.306386043446473" />
+      <entry key="M10" value="31.693663849945025" />
+      <entry key="M15" value="40.839621394628026" />
+      <entry key="M30" value="74.39945213661345" />
+      <entry key="H1" value="130.09445800264174" />
+      <entry key="H2" value="186.39356306689976" />
+      <entry key="H4" value="227.4776960229055" />
+      <entry key="D1" value="271.0569361092966" />
+      <entry key="W1" value="279.5521276403629" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.955883685988597E-151" />
-      <entry key="S2" value="2.653262850061776E-38" />
-      <entry key="S5" value="9.322064652189608E-16" />
-      <entry key="S10" value="3.053259362365935E-8" />
-      <entry key="S30" value="0.003240925414918061" />
-      <entry key="S60" value="0.07083756619958181" />
-      <entry key="M2" value="0.40847812943021" />
-      <entry key="M5" value="1.312974533077577" />
-      <entry key="M10" value="2.081178480764769" />
-      <entry key="M15" value="2.652296782347702" />
-      <entry key="M30" value="3.991074904220444" />
-      <entry key="H1" value="5.425207054965129" />
-      <entry key="H2" value="6.521175040396786" />
-      <entry key="H4" value="7.204754041013184" />
-      <entry key="D1" value="7.858916456513893" />
-      <entry key="W1" value="7.979624882461798" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="4.98716835114986E-136" />
+      <entry key="S10" value="2.2331968903681224E-68" />
+      <entry key="S30" value="2.816062816372719E-23" />
+      <entry key="S60" value="5.306662826842463E-12" />
+      <entry key="M2" value="2.3066787529322177E-6" />
+      <entry key="M5" value="0.0062966310727454785" />
+      <entry key="M10" value="0.12389862477929996" />
+      <entry key="M15" value="0.39603461610407076" />
+      <entry key="M30" value="1.5674361181714596" />
+      <entry key="H1" value="3.556581643260762" />
+      <entry key="H2" value="5.579668194490765" />
+      <entry key="H4" value="7.062103323891026" />
+      <entry key="D1" value="8.639462105980643" />
+      <entry key="W1" value="8.9474855294887" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.4583875733806613E-4" />
-      <entry key="MS500" value="0.18974011377158098" />
-      <entry key="S2" value="0.7196948959761513" />
-      <entry key="S5" value="1.1851747733233169" />
-      <entry key="S10" value="1.7377155824608768" />
-      <entry key="S30" value="4.427540843028356" />
-      <entry key="S60" value="8.166155525538256" />
-      <entry key="M2" value="14.833778823043874" />
-      <entry key="M5" value="30.96599166832275" />
-      <entry key="M10" value="50.92721939856151" />
-      <entry key="M15" value="69.19537568472076" />
-      <entry key="M30" value="111.6927590495048" />
-      <entry key="H1" value="155.10935207272897" />
-      <entry key="H2" value="187.3417556486455" />
-      <entry key="H4" value="207.15955944813695" />
-      <entry key="D1" value="225.9628230604812" />
-      <entry key="W1" value="229.41732741310273" />
+      <entry key="MS100" value="1.0770447177383533" />
+      <entry key="MS500" value="1.8184224417798625" />
+      <entry key="S2" value="3.7301980561762678" />
+      <entry key="S5" value="6.448037996133105" />
+      <entry key="S10" value="8.781884436183674" />
+      <entry key="S30" value="11.520785648216131" />
+      <entry key="S60" value="13.369457679721663" />
+      <entry key="M2" value="16.348970758397826" />
+      <entry key="M5" value="23.30098494139378" />
+      <entry key="M10" value="31.80892961515224" />
+      <entry key="M15" value="41.22576624770507" />
+      <entry key="M30" value="75.95092249184344" />
+      <entry key="H1" value="133.63265298250624" />
+      <entry key="H2" value="191.95857915779476" />
+      <entry key="H4" value="234.53045504456517" />
+      <entry key="D1" value="279.6944816928497" />
+      <entry key="W1" value="288.4993293501504" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,36 +102,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.cv_simple.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/StudentKarenAmumpair/IdeaProjects/FYP-PROTOTYPE/src&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.cv_extractor (1).executor": "Run",
+    "Python.cv_simple.executor": "Run",
+    "Python.test_cv_simple.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/StudentKarenAmumpair/PycharmProjects/FYP-AI-INTERVIEW-COACH-SYSTEM/src/ui",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\StudentKarenAmumpair\PycharmProjects\FYP-AI-INTERVIEW-COACH-SYSTEM\src\ui" />
+      <recent name="C:\Users\StudentKarenAmumpair\PycharmProjects\FYP-AI-INTERVIEW-COACH-SYSTEM\src" />
       <recent name="C:\Users\StudentKarenAmumpair\IdeaProjects\FYP-PROTOTYPE\src" />
     </key>
   </component>
-  <component name="RunManager">
-    <configuration name="cv_simple" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.cv_extractor (1)">
+    <configuration name="cv_extractor (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="FYP-PROTOTYPE" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -142,7 +154,7 @@
       <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
       <option name="RUN_TOOL" value="" />
       <option name="RUN_AS_SCRIPT" value="false" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/cv_simple.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/cv_extractor.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -151,6 +163,64 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
+    <configuration name="cv_extractor" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="FYP-PROTOTYPE" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\AppData\Local\Programs\Python\Python314\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="C:\Users\StudentKarenAmumpair\PycharmProjects\FYP-AI-INTERVIEW-COACH-SYSTEM\src\cv_extractor.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_cv_extractor" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="FYP-PROTOTYPE" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="~\AppData\Local\Programs\Python\Python314\python.exe" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="false" />
+      <option name="SCRIPT_NAME" value="C:\Users\StudentKarenAmumpair\PycharmProjects\FYP-AI-INTERVIEW-COACH-SYSTEM\src\test_cv_extractor.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.cv_extractor (1)" />
+        <item itemvalue="Python.test_cv_extractor" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -168,7 +238,7 @@
       <updated>1796135787208</updated>
       <workItem from="1796136626855" duration="2946000" />
       <workItem from="1796212443561" duration="2435000" />
-      <workItem from="1796220306360" duration="1043000" />
+      <workItem from="1796220306360" duration="4655000" />
     </task>
     <task id="LOCAL-00001" summary="added extract personal info function">
       <option name="closed" value="true" />
@@ -186,7 +256,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796220651494</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Add extract work experience">
+      <option name="closed" value="true" />
+      <created>1796221388791</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796221388791</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -195,10 +273,13 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="added extract personal info function" />
     <MESSAGE value="Add extract_education for degree, institution and graduation year" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add extract_education for degree, institution and graduation year" />
+    <MESSAGE value="Add extract work experience" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add extract work experience" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/FYP_PROTOTYPE$cv_simple.coverage" NAME="cv_simple Coverage Results" MODIFIED="1796139555090" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
-    <SUITE FILE_PATH="coverage/FYP_AI_INTERVIEW_COACH_SYSTEM$cv_simple.coverage" NAME="cv_simple Coverage Results" MODIFIED="1796221260895" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/FYP_AI_INTERVIEW_COACH_SYSTEM$cv_extractor__1_.coverage" NAME="cv_extractor (1) Coverage Results" MODIFIED="1796224618633" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/FYP_AI_INTERVIEW_COACH_SYSTEM$cv_simple.coverage" NAME="cv_simple Coverage Results" MODIFIED="1796222458750" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
+    <SUITE FILE_PATH="coverage/FYP_AI_INTERVIEW_COACH_SYSTEM$test_cv_simple.coverage" NAME="test_cv_simple Coverage Results" MODIFIED="1796222554677" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
   </component>
 </project>

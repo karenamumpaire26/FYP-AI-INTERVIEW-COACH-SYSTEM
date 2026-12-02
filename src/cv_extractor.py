@@ -1,5 +1,5 @@
 
-import json, re, sys
+import json, os, re, sys
 
 current_cv = """Karen Amumpaire
 +353 83 0239005
@@ -43,6 +43,8 @@ Voluntary:
 * Peer Mentor, Foroige | June 2024- Present.
 * Provided guidance and mentorship to young individuals.
 * Developed leadership and relationship-building skills.
+Skills:
+Python, Java, SQL, HTML, CSS, JavaScript, Teamwork, Communication
 """
 
 headings={"skills": "skills", "technical skills": "skills",
@@ -123,7 +125,7 @@ def extract_work_experience(lines):
     for line in lines:
         if has_year(line) and len(line.split()) <= 15:
             title, company, dates = split_line(line)
-            jobs.append({"title": title, "company": company, "duration": dates,"key_achievements":[]})
+            jobs.append({"job_title": title, "company": company, "duration": dates,"key_achievements":[]})
         elif len(jobs) > 0 :
             job=jobs[-1]
             if job["company"] == "" and len(job["key_achievements"]) == 0:
@@ -132,10 +134,56 @@ def extract_work_experience(lines):
                 job["key_achievements"].append(line)
 
     return jobs
+def extract_skills(lines):
+    soft_words = ["teamwork", "communication", "leadership", "problem solving", "time management"]
+    core_skills = []
+    soft_skills = []
+    for line in lines:
+        for skill in line.split(","):
+            skill = skill.strip(" .")
+            if skill == "":
+                continue
+            if skill.lower() in soft_words:
+                soft_skills.append(skill)
+            else:
+                core_skills.append(skill)
+    return {"core_skills": core_skills, "soft_skills": soft_skills}
+
+
+def extract_projects(lines):
+    projects = []
+    for line in lines:
+        if " - " in line:
+            name, description = line.split(" - ", 1)
+        else:
+            name, description = line, ""
+        projects.append({"project_name": name.strip(), "description": description.strip(" .")})
+    return projects
+
+
+def extract_cv(text):
+    # the five sections from Table 2
+    sections = split_sec(text)
+    return {"personal_info": extract_personal_info(sections["personal_info"]),
+            "skills": extract_skills(sections["skills"]),
+            "education": extract_education(sections["education"]),
+            "work_experience": extract_work_experience(sections["work_experience"]),
+            "projects": extract_projects(sections["projects"])}
+
+
+def read_cv(path):
+    if os.path.splitext(path)[1].lower() != ".txt":
+        print("Please upload a valid document")
+        sys.exit(1)
+    file = open(path, encoding="utf-8")
+    text = file.read()
+    file.close()
+    return text
+
+
 if __name__ == "__main__":
-    sections = split_sec(current_cv)
-    print(extract_personal_info(sections["personal_info"]))
-    for i in extract_education(sections["education"]):
-        print(i)
-    for i in extract_work_experience(sections["work_experience"]):
-        print(i)
+    if len(sys.argv) > 1:
+        cv_text = read_cv(sys.argv[1])
+    else:
+        cv_text = current_cv
+    print(json.dumps(extract_cv(cv_text), indent=2, ensure_ascii=False))

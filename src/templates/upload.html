@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="step">Step 1 of 2: Upload</div>
+{% if error %}<div class="error" role="alert">{{ error }}</div>{% endif %}
+<form method="post" action="/profile" enctype="multipart/form-data">
+  <label for="cv">Upload CV (.txt)</label>
+  <input type="file" id="cv" name="cv" accept=".txt">
+  <label for="cv_text">Or paste your CV text</label>
+  <textarea id="cv_text" name="cv_text" placeholder="Paste the text of your CV here"></textarea>
+  <button type="submit">Read my CV</button>
+</form>
+{% endblock %}

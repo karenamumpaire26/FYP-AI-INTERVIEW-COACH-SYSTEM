@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="step">Step 2 of 2: Your profile</div>
+<p class="question">{{ cv.personal_info.name or "Name not found" }}</p>
+<p>{{ cv.personal_info.email or "Email not found" }}{% if cv.personal_info.phone %} · {{ cv.personal_info.phone }}{% endif %}</p>
+
+<label>Education</label>
+{% for e in cv.education %}
+  <p><strong>{{ e.degree }}</strong><br>{{ e.institution }} · {{ e.graduation_year }}</p>
+{% else %}<p>None found</p>{% endfor %}
+
+<label>Work experience</label>
+{% for j in cv.work_experience %}
+  <p><strong>{{ j.job_title }}</strong>, {{ j.company }}<br>{{ j.duration }}</p>
+{% else %}<p>None found</p>{% endfor %}
+
+<label>Skills</label>
+{% if cv.skills.core_skills or cv.skills.soft_skills %}
+  <p>{{ (cv.skills.core_skills + cv.skills.soft_skills) | join(", ") }}</p>
+{% else %}<p>None found</p>{% endif %}
+
+<label>Projects</label>
+{% for p in cv.projects %}
+  <p><strong>{{ p.project_name }}</strong><br>{{ p.description }}</p>
+{% else %}<p>None found</p>{% endfor %}
+
+<a class="button" href="/">Upload another CV</a>
+
+{% endblock %}
