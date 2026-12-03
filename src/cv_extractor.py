@@ -162,7 +162,7 @@ def extract_projects(lines):
 
 
 def extract_cv(text):
-    # the five sections from Table 2
+   
     sections = split_sec(text)
     return {"personal_info": extract_personal_info(sections["personal_info"]),
             "skills": extract_skills(sections["skills"]),
